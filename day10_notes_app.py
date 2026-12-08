@@ -1,4 +1,4 @@
-# Day 10 - Notes App - File Handling
+#Day 10 - Notes App - File Handling
 
 while True:
     print("\n--- NOTES APP ---")

@@ -9,4 +9,4 @@ friends.append("Ram")
 print("New list:", friends)
 
 for name in friends:
-    print("Hi", name)
+    print("Hi", name) 

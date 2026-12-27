@@ -1,18 +1,19 @@
-# 🐍 My Python Learning Journey
+# 🐍 My 30 Days Python Journey ✅ Completed
 
-Hi! I'm Mythili. I learned Python in 30 Days.
+Hi! I'm Mythili. I completed 30 Days of Python without missing a day.
 
 ## What I Learned
-- Day 1-5: Basics, Variables, Loops
-- Day 6-10: Functions, Lists, Files
-- Day 11-15: Dictionary, OOP, Inheritance
-- Day 16-20: Projects - ToDo App, Expense Tracker
-- Day 21-30: Advanced + Final Project
+- Basics, Variables, Loops, Functions
+- Lists, Dictionary, Strings, Files
+- OOP, Inheritance, Error Handling
+- APIs and Real Projects
 
 ## My Projects
-1. Student Marks Manager
-2. ToDo App
-3. Expense Tracker
-4. Student Management System
+1. 🏧 ATM Machine
+2. 💰 Expense Tracker
+3. 🌦️ Weather App
+4. 📚 Library Management
+5. 🎓 Student Management System (Final Project)
 
-Goal: To become a Python Developer
+## Goal
+To become a Python Developer 🚀
